@@ -20,7 +20,7 @@ jobs:
       CODE_PATHS_REGEX: '^(lib/|test/|tool/|example/|doc/|pubspec\.ya?ml$|pubspec\.lock$|analysis_options\.yaml$|README\.md$|CHANGELOG\.md$|LICENSE$)'
 
     steps:
-      - uses: actions/checkout@v6
+      - uses: actions/checkout@v7
         with:
           fetch-depth: 0
 
